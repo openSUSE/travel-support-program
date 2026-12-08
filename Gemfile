@@ -83,7 +83,7 @@ group :development do
   # for static code analisys
   gem 'rubocop', '~> 1.0', require: false
   gem 'rubocop-rails', '~> 2.0', require: false
-  gem 'rubocop-rspec', '~> 3.0', require: false
+  gem 'rubocop-rspec', '~> 3.11', require: false
   gem 'rubocop-capybara', require: false
 end
 
